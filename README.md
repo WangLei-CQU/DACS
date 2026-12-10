@@ -56,8 +56,6 @@ Evaluate a trained checkpoint:
 python -B evaluate.py --checkpoint results/dsads_people/target_0/seed_0/best_model.pt --setting dsads_people --target 0 --seed 0 --device cuda:0 --output evaluation.json
 ```
 
-DACS uses the full prediction head for final inference.
-
 ## Results
 
 Aggregate experimental results:
