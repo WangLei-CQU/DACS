@@ -1,0 +1,16 @@
+{
+  "dataset_name": "xtime_wesad",
+  "data_root": "data",
+  "x_file": "xtime/wesad/wesad_x.npy",
+  "y_file": "xtime/wesad/wesad_y.npy",
+  "class_index": 0,
+  "domain_index": 1,
+  "num_classes": 4,
+  "input_shape": [8, 1, 200],
+  "target_domains": [0, 1, 2, 3],
+  "val_strategy": "domain_split",
+  "val_ratio": 0.2,
+  "auto_group_large_domains": true,
+  "domain_grouping_threshold": 5,
+  "num_domain_groups": 4
+}

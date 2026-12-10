@@ -1,0 +1,17 @@
+{
+  "dataset_name": "usc_people",
+  "data_root": "data",
+  "x_file": "usc/usc_x.npy",
+  "y_file": "usc/usc_y.npy",
+  "class_index": 0,
+  "domain_index": 1,
+  "num_classes": 12,
+  "input_shape": [6, 1, 200],
+  "target_domains": [0, 1, 2, 3],
+  "val_strategy": "domain_split",
+  "val_ratio": 0.2,
+  "domain_groups": [[1, 11, 2, 0], [6, 3, 9, 5], [7, 13, 8, 10], [4, 12]],
+  "auto_group_large_domains": true,
+  "domain_grouping_threshold": 5,
+  "num_domain_groups": 4
+}

@@ -1,0 +1,17 @@
+{
+  "dataset_name": "wesad_people",
+  "data_root": "data",
+  "x_file": "wesad/wesad_x.npy",
+  "y_file": "wesad/wesad_y.npy",
+  "class_index": 0,
+  "domain_index": 1,
+  "num_classes": 4,
+  "input_shape": [8, 1, 200],
+  "target_domains": [0, 1, 2, 3],
+  "val_strategy": "domain_split",
+  "val_ratio": 0.2,
+  "domain_groups": [[0, 1, 2, 3], [4, 5, 6, 7], [8, 9, 10, 11], [12, 13, 14]],
+  "auto_group_large_domains": true,
+  "domain_grouping_threshold": 5,
+  "num_domain_groups": 4
+}

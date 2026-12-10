@@ -1,0 +1,131 @@
+{
+  "files": [
+    {
+      "bytes": 410400128,
+      "dtype": "float64",
+      "path": "data/dsads/dsads_x.npy",
+      "sha256": "36d73093e76136fc6c464a2315f0a32eb9846cfff8d07aadc7daff2bacd0d261",
+      "shape": [
+        45600,
+        9,
+        125
+      ]
+    },
+    {
+      "bytes": 1094528,
+      "dtype": "float64",
+      "path": "data/dsads/dsads_y.npy",
+      "sha256": "b4c90529795c8d800060928ea785642c9f31aa99df1e94a864073a77f5fb60b2",
+      "shape": [
+        45600,
+        3
+      ]
+    },
+    {
+      "bytes": 687729728,
+      "dtype": "float64",
+      "path": "data/pamap/pamap_x.npy",
+      "sha256": "9defc5c8cef346059c542ec76892dd11c61de9057ee8e4b8581b3df436b50f25",
+      "shape": [
+        47759,
+        9,
+        200
+      ]
+    },
+    {
+      "bytes": 1146344,
+      "dtype": "float64",
+      "path": "data/pamap/pamap_y.npy",
+      "sha256": "99476cd459a4caeebb62903c45d746fa6610ef883169d47650bfba7897a83407",
+      "shape": [
+        47759,
+        3
+      ]
+    },
+    {
+      "bytes": 261168128,
+      "dtype": "float64",
+      "path": "data/usc/usc_x.npy",
+      "sha256": "f0b4b04489e5fbbbbc64cd74655c6f808763809360cf75f9993aaa543cce4c60",
+      "shape": [
+        27205,
+        6,
+        200
+      ]
+    },
+    {
+      "bytes": 653048,
+      "dtype": "float64",
+      "path": "data/usc/usc_y.npy",
+      "sha256": "44fb3f6e244d7a2597fa6d4c1972f9c547878aace4454940f131710906c71930",
+      "shape": [
+        27205,
+        3
+      ]
+    },
+    {
+      "bytes": 190553728,
+      "dtype": "float64",
+      "path": "data/wesad/wesad_x.npy",
+      "sha256": "37320f82cb553d89e9b4c82cf2224c6b1832fc4a45e27877340804173393f9c5",
+      "shape": [
+        14887,
+        8,
+        200
+      ]
+    },
+    {
+      "bytes": 357416,
+      "dtype": "float64",
+      "path": "data/wesad/wesad_y.npy",
+      "sha256": "5e24a1900c4f3bf684898037c3941a59a3783105686d9d7a83d2eae8b3c81cad",
+      "shape": [
+        14887,
+        3
+      ]
+    },
+    {
+      "bytes": 530971328,
+      "dtype": "float64",
+      "path": "data/xtime/pamap/pamap_x.npy",
+      "sha256": "5fe4b3d061a6cfaa9ee9c577a198b70526e1b312b67ce16b3596c3965221a21c",
+      "shape": [
+        12291,
+        27,
+        200
+      ]
+    },
+    {
+      "bytes": 196784,
+      "dtype": "int64",
+      "path": "data/xtime/pamap/pamap_y.npy",
+      "sha256": "d98678ee4d8f81fa25e8854125404fb3a47df22355c126882bf3bd3f3d86fa02",
+      "shape": [
+        12291,
+        2
+      ]
+    },
+    {
+      "bytes": 190553728,
+      "dtype": "float64",
+      "path": "data/xtime/wesad/wesad_x.npy",
+      "sha256": "f0754587e6bb9719c621f41c269bb6f1b802107432c940af74a471c70138acda",
+      "shape": [
+        14887,
+        8,
+        200
+      ]
+    },
+    {
+      "bytes": 238320,
+      "dtype": "int64",
+      "path": "data/xtime/wesad/wesad_y.npy",
+      "sha256": "f85f30a865a64de73ebbdfdddc8460d2dccd962e902956e554592735364a4c77",
+      "shape": [
+        14887,
+        2
+      ]
+    }
+  ],
+  "storage": "Original processed arrays, copied without alteration."
+}

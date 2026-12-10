@@ -1,0 +1,23 @@
+{
+  "epochs": 30,
+  "steps_per_epoch": 100,
+  "batch_size": 128,
+  "eval_batch_size": 128,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "lambda_s": 0.3,
+  "lambda_r": 0.3,
+  "validation_ratio": 0.2,
+  "checkpoint_metric": "accuracy",
+  "inference_head": "full",
+  "num_workers": 0,
+  "model": {
+    "evidence_dim": 128,
+    "temporal_dim": 128,
+    "operator_hidden": 8,
+    "heads": 2,
+    "kernel": 5,
+    "gamma_init": 0.02,
+    "gamma_max": 0.15
+  }
+}

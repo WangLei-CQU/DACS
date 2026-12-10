@@ -1,0 +1,17 @@
+{
+  "dataset_name": "dsads_people",
+  "data_root": "data",
+  "x_file": "dsads/dsads_x.npy",
+  "y_file": "dsads/dsads_y.npy",
+  "class_index": 0,
+  "domain_index": 1,
+  "num_classes": 19,
+  "input_shape": [9, 1, 125],
+  "target_domains": [0, 1, 2, 3],
+  "val_strategy": "domain_split",
+  "val_ratio": 0.2,
+  "domain_groups": [[0, 1], [2, 3], [4, 5], [6, 7]],
+  "auto_group_large_domains": true,
+  "domain_grouping_threshold": 5,
+  "num_domain_groups": 4
+}

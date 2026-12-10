@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+results/
+summaries/
+.venv/
+data/**/*.npy
+*.pt
+*.pth
+*.ckpt
+*.zip
+.env
