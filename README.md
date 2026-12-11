@@ -67,3 +67,8 @@ python -B summarize.py
 ## Supplementary Material
 
 The supplementary appendix is provided [Supplementary Appendix](Appendix.pdf).
+
+## License
+
+This project is released under the [MIT License](LICENSE).
+
